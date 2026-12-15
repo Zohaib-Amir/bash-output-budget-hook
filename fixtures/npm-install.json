@@ -1,0 +1,30 @@
+{
+  "name": "npm-install",
+  "note": "Sample data: real output of `command`, run by scripts/capture.ts against fixture-project/ (git-log: a scripted sample history). Local paths replaced with <repo> and ~.",
+  "command": "npm install",
+  "exitCode": 0,
+  "stdout": "\nadded 49 packages, and audited 50 packages in 3s\n\n3 packages are looking for funding\n  run `npm fund` for details\n\n5 vulnerabilities (3 moderate, 2 critical)\n\nSome issues need review, and may require choosing\na different dependency.\n\nRun `npm audit` for details.\n",
+  "stderr": "npm warn deprecated har-validator@5.1.5: this library is no longer supported\nnpm warn deprecated uuid@3.4.0: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).\nnpm warn deprecated request@2.88.2: request has been deprecated, see https://github.com/request/request/issues/3142\n",
+  "mustKeep": [
+    {
+      "stream": "stderr",
+      "contains": "npm warn deprecated har-validator@5.1.5"
+    },
+    {
+      "stream": "stderr",
+      "contains": "npm warn deprecated uuid@3.4.0"
+    },
+    {
+      "stream": "stderr",
+      "contains": "npm warn deprecated request@2.88.2"
+    },
+    {
+      "stream": "stdout",
+      "contains": "added 49 packages"
+    },
+    {
+      "stream": "stdout",
+      "contains": "5 vulnerabilities (3 moderate, 2 critical)"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "sample-shop-cart",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Sample project used only to capture real command output for the benchmark fixtures",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "request": "2.88.2"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2"
+  }
+}
